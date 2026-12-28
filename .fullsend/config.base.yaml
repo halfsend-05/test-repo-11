@@ -1,0 +1,9 @@
+connections:
+    bt-openbao:
+        kind: vault
+        vault_address: https://bt-openbao-7763705e.test-fullsend.org
+secrets:
+    OTEL_EXPORTER_OTLP_TRACES_HEADERS:
+        connection: bt-openbao
+        vault_secrets:
+            - secret/data/fullsend-bt/s-57455640ccf4e1bf/trusted-otel_exporter_otlp_traces_headers
